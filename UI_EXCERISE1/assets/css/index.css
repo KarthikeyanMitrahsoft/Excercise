@@ -1,0 +1,589 @@
+.mainContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+h2 {
+    font-family: sans-serif;
+    font-weight: normal;
+    font-size: 1.30rem;
+    padding-top: 2%;
+    margin: 0 0 5px 7px;
+    clear: left;
+}
+
+.container {
+    font-family: sans-serif;
+    padding-top: 0.5%;
+    width: 34%;
+
+}
+
+.formContainer {
+    padding: 2% 3% 0% 2%;
+    background-color: white;
+}
+
+.imageContainer {
+    height: 70%;
+    cursor: pointer;
+}
+
+.mortageLoan:focus-within {
+    background-color: #FFF7C0;
+}
+
+.image {
+    background-color: #99CC00;
+}
+
+.imageClass {
+    width: 25%;
+}
+
+body {
+    background-color: #669900
+}
+
+.mortageLoan {
+    padding: 1%;
+}
+
+.headerLabel {
+    font-size: 80%;
+    font-weight: 570;
+    opacity: 80%;
+}
+
+.mortageLoan select {
+    width: 50%;
+    margin-top: 1%;
+}
+
+.dollar {
+    width: 15%;
+    display: flex;
+    gap: 5%;
+}
+
+.loanAmount:focus-within {
+    background-color: #FFF7C0;
+}
+
+.cents {
+    width: 15%;
+}
+
+.dollarToCents {
+    display: flex;
+    gap: 1.5%;
+    margin-top: 1%;
+}
+
+.dollar input {
+    width: 100%;
+    height: 55%;
+}
+
+.cents input {
+    width: 15%;
+    height: 55%;
+}
+
+.dollar p {
+    margin-left: 10px;
+}
+
+.typeProperty:focus-within {
+    background-color: #FFF7C0;
+}
+
+.typeProperty {
+    padding: 2% 1%;
+}
+
+.typeProperty select {
+    width: 50%;
+    margin-top: 1%;
+}
+.priceOrValueProperty:focus-within {
+    background-color: #FFF7C0;
+}
+
+.estimatedDollar {
+    width: 12%;
+}
+
+.estimatedPriceOrValue {
+    display: flex;
+    gap: 1%;
+    margin-top: 1%;
+}
+
+.loactionProperty:focus-within {
+    background-color: #FFF7C0;
+}
+
+.loactionProperty,.priceOrValueProperty,.loanAmount {
+    padding: 1.5% 1%;
+}
+
+.loactionPropertyAddress {
+    margin-top: 1%;
+}
+
+.cityState {
+    display: flex;
+    gap: 4%;
+    margin-top: 1%;
+}
+
+.city{
+    width: 100%;
+}
+
+.city input {
+    width: 100%;
+    height: 55%;
+}
+
+.state {
+    width: 100%;
+}
+
+.state input {
+    width: 97%;
+    height: 55%;
+}
+
+.postalCountry {
+    display: flex;
+    gap: 4%;
+    margin-top: 2%;
+}
+
+.streetAddress {
+    width: 100%;
+}
+
+.streetAddress input {
+    width: 98%;
+    height: 60%;
+}
+
+.streetPart {
+    padding-bottom: 2%;
+}
+
+.addressPart {
+    padding-bottom: 2%;
+}
+
+.postal {
+    width: 100%;
+}
+
+.postal input {
+    width: 100%;
+    height: 50%;
+}
+
+.country {
+    width: 100%;
+}
+
+.country select {
+    width: 98%;
+    height: 52%;
+}
+
+.paymentPercentage:focus-within {
+    background-color: #FFF7C0;
+}
+
+.paymentPercentage {
+    padding: 1.5% 1%;
+
+}
+
+.paymentPercentageLabel {
+    font-weight: 900;
+}
+
+.paymentPercentage select {
+    width: 50%;
+    margin-top: 1%;
+}
+
+.mortageCompany:focus-within {
+    background-color: #FFF7C0;
+}
+
+.mortageCompany {
+    padding: 1.5% 1%;
+}
+
+.mortageCompany select {
+    width: 50%;
+    margin-top: 1%;
+}
+
+.referalEstateAgent:focus-within {
+    background-color: #FFF7C0;
+}
+
+.referalEstateAgent {
+    padding: 1.5% 1%;
+}
+
+.referalEstateAgentLabel {
+    font-weight: 900;
+}
+
+.referalEstateAgent select {
+    width: 50%;
+    margin-top: 1%;
+}
+
+.age:focus-within {
+    background-color: #FFF7C0;
+}
+
+.age {
+    padding: 1% 1%;
+}
+
+.ageLabel {
+    font-weight: 900;
+}
+
+.age input {
+    width: 30%;
+    margin-top: 1%;
+}
+
+.occupation:focus-within {
+    background-color: #FFF7C0;
+}
+
+.occupation {
+    padding: 1% 1%;
+}
+
+.occupation input {
+    width: 50%;
+    margin-top: 1%;
+}
+
+.currentJob:focus-within {
+    background-color: #FFF7C0;
+}
+
+.currentJob {
+    padding: 1% 1%;
+}
+
+.currentJob select {
+    width: 50%;
+    margin-top: 1%;
+}
+
+.houseHold {
+    display: flex;
+    gap: 5px;
+    margin-top: 1%;
+}
+
+.houseHoldContainerLabel {
+    font-weight: 900;
+}
+
+.houseHoldContainer:focus-within {
+    background-color: #FFF7C0;
+}
+
+.houseHoldContainer {
+    padding: 2% 1%;
+}
+
+.creditRating:focus-within {
+    background-color: #FFF7C0;
+}
+
+.creditRating {
+    padding: 1% 1%;
+}
+
+.creditRating select {
+    width: 50%;
+    margin-top: 1%;
+}
+
+.formBreak {
+    border-top: dotted black 0.1px;
+    padding: 1%;
+    opacity: 0.5;
+    margin-top: 3%;
+}
+.label {
+    display: inline-block;
+}
+
+.contactInformationLabel {
+    padding: 1%;
+}
+
+.name:focus-within {
+    background-color: #FFF7C0;
+}
+
+.name {
+    padding: 1% 1%;
+}
+
+.nameDetails {
+    display: flex;
+    gap: 6px;
+    text-align: center;
+    width: 50%;
+    margin-top: 1%;
+}
+
+.nameTitle {
+    width: 20%;
+}
+
+.nameTitle input {
+    width: 82%;
+    height: 55%;
+    margin-bottom: 5%;
+}
+
+.nameFirst {
+    width: 80%;
+}
+
+.nameFirst input {
+    width: 95%;
+    height: 55%;
+    margin-bottom: 5%;
+}
+
+.nameLast {
+    width: 100%;
+}
+
+.nameLast input {
+    width: 120%;
+    height: 55%;
+    margin-bottom: 5%;
+}
+
+.nameSuffix {
+    width: 80%;
+}
+
+.nameSuffix input {
+    width: 40%;
+    height: 55%;
+    margin-bottom: 5%;
+}
+
+.contactInformationAddress:focus-within {
+    background-color: #FFF7C0;
+}
+
+.contactInformationAddress {
+    padding: 2% 1%;
+}
+
+.contactInformationAddressLabel {
+    font-weight: 900;
+}
+
+.contactInformationStreetAddress {
+    padding-bottom: 3%;
+}
+
+.primaryPhone:focus-within {
+    background-color: #FFF7C0;
+}
+
+.primaryPhone {
+    padding: 1% 1%;
+}
+
+.primaryPhoneForFlex {
+    display: flex;
+    gap: 5%;
+    text-align: center;
+    margin-top: 1%;
+    width: 20%;
+}
+
+.primaryPhoneCode {
+    width: 40%;
+}
+
+.primaryPhoneNumberText {
+    margin-top: 10%;
+}
+
+.primaryPhoneCode input {
+    width: 25px;
+    height: 22px;
+}
+
+.primaryPhoneFirstNumber {
+    width: 40%;
+}
+
+.primaryPhoneFirstNumber input {
+    width: 25px;
+    height: 22px;
+}
+
+.primaryPhoneLastNumber {
+    width: 100%;
+}
+
+.primaryPhoneLastNumber input {
+    width: 100%;
+    height: 22px;
+}
+
+.alternatePhone:focus-within {
+    background-color: #FFF7C0;
+}
+
+.alternatePhone {
+    padding: 1% 1%;
+}
+
+.alternateNumberText {
+    margin-top: 10%;
+}
+
+.alternatePhoneForFlex {
+    display: flex;
+    gap: 6px;
+    text-align: center;
+    margin-top: 1%;
+    width: 20%;
+}
+
+.email:focus-within {
+    background-color: #FFF7C0;
+}
+
+.email {
+    padding: 1% 1%;
+}
+
+.email input {
+    width: 98%;
+    margin-top: 1%;
+}
+
+.submit:focus-within {
+    background-color: #FFF7C0;
+}
+
+.submit {
+    padding: 2% 1%;
+}
+
+button {
+    width: 5rem;
+    font-size: 100%;
+}
+
+.conditionOfService {
+    margin-top: 6%;
+    padding: 1% 1% 5% 3%;
+}
+
+.conditionOfService a {
+    color: #007FAA;
+}
+
+.sponsorContainer {
+    display: block;
+    text-align: center;
+    margin-top: 1%;
+    margin-bottom: 4%;
+    
+}
+
+.poweredBy a {
+    font-size: 65%;
+    font-weight: 300;
+    text-decoration: none;
+    color: #67754d;
+}
+
+.imgProperty {
+    width: 15%;
+}
+
+.formCreateLink {
+    font-size: 84%;
+    color: #616e28;
+}
+
+.formCreateLink a {
+    color: #49208f;
+    width: 20%;
+    height: 50%;
+    font-size: 100%;
+    font-weight: 500;
+}
+
+.containerHover:focus-within {
+    background-color: #FFF7C0;
+}
+
+input {
+    padding: 0.5%;
+    border-top: 1.9px solid #7c7c7c;
+    border-right: 0.1px solid #c3c3c3;
+    border-left: 0.1px solid #c3c3c3;
+    border-bottom: 0.1px solid #ddd;
+    width: 100%;
+}
+select{
+    border-top: 2px solid darkgray;
+    border-right: 0.1px solid #7c7c7c;
+    border-left: 0.1px solid #7c7c7c;
+    border-bottom: 0.1px solid #7c7c7c;
+    width: 100%;
+    height: 50%;
+}
+
+.labelForText {
+    font-size: 70%;
+    color: rgb(58, 57, 57);
+}
+
+.labelForTerms {
+    font-family: sans-serif;
+    font-size: 14px;
+    color: rgb(129, 129, 129);
+}
+
+span {
+    margin: top left bottom right;
+}
+
+.titleLabe {
+    margin-top: 10%;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

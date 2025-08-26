@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortage Application</title>
+    <link rel="icon" type="icon/png" href="./assets/images/TitleLogo.png">
+    <link rel="stylesheet" href="./assets/Css/index.css">
+</head>
+
+<body>
+    <div class="mainContainer">
+        <div class="container">
+            <a target="_blank" title="Powerd by Wufoo" href="https://www.wufoo.com/?utm_source=form-header&utm_medium=logo">
+                <div class="imageContainer">
+                    <div class="image">
+                        <img class="imageClass" src="./assets/images/wflogo-logo.png" alt="Loading">
+                    </div>
+                </div>
+            </a>
+            <div class="mainForm">
+                <form>
+                    <div class="formContainer">
+                        <div class="mortgage">
+                            <div class="mortageLabel">
+                                <h2>Mortage Application</h2>
+                            </div>
+                            <div class="formBreak"></div>
+                            <div class="mortageLoan" class="containerHover">
+                                <div class="headerLabel"><label>Purpose of Mortage or Loan</label></div>
+                                <select class="heightForInput">
+                                    <option>Home Loan</option>
+                                    <option>Home Mortage</option>
+                                    <option>Refinance</option>
+                                    <option>Home Mortage Refinance</option>
+                                    <option>Debt Consolidation Loan</option>
+                                    <option>Second Mortage</option>
+                                    <option>Home Equity Loan</option>
+                                    <option>Home Improvement Loan</option>
+                                    <option>Bad Credit Home Mortage</option>
+                                </select>
+                            </div>
+                            <div class="loanAmount">
+                                <div class="headerLabel"><label>Loan Amount</label></div>
+                                <div class="dollarToCents">
+                                    <div class="dollar">
+                                        <div class="dollarSymbol">
+                                            <label>$</label>
+                                        </div>
+                                        <div>
+                                            <input type="number"/>
+                                            <div><label class="labelForText">Dollars</label></div>
+                                        </div>
+                                    </div>
+                                    <span>.</span>
+                                    <div class="cents">
+                                        <input type="number">
+                                        <div><label class="labelForText">Cents</label></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="typeProperty">
+                                <div class="headerLabel"><label>Type of Property</label></div>
+                                <select>
+                                    <option>House</option>
+                                    <option>Condo</option>
+                                    <option>Land</option>
+                                </select>
+                            </div>
+                            <div class="priceOrValueProperty">
+                                <div class="headerLabel"><label>Estimated Price or Value of Property</label></div>
+                                <div class="dollarToCents">
+                                    <div class="dollar">
+                                        <div class="dollarSymbol">
+                                            <label>$</label>
+                                        </div>
+                                        <div>
+                                            <input type="number" />
+                                            <div><label class="labelForText">Dollars</label></div>
+                                        </div>
+                                    </div>
+                                    <span>.</span>
+                                    <div class="cents">
+                                        <input type="number">
+                                        <div><label class="labelForText">Cents</label></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="loactionProperty">
+                                <div><label class="headerLabel">Location of Property</label></div>
+                                <div class="loactionPropertyAddress">
+                                    <div class="streetAddress">
+                                        <div class="streetPart">
+                                            <input type="text">
+                                            <div class="streetLabel"><label class="labelForText">Street Address</label>
+                                            </div>
+                                        </div>
+                                        <div class="addressPart">
+                                            <input type="text">
+                                            <div class="addressLabel"><label class="labelForText">Address Line2</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="cityState">
+                                        <div class="city">
+                                            <input type="text">
+                                            <div><label class="labelForText">City</label></div>
+                                        </div>
+                                        <div class="state">
+                                            <input type="text">
+                                            <div><label class="labelForText">State / Province / Region</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="postalCountry">
+                                        <div class="postal">
+                                            <input type="number">
+                                            <div><label class="labelForText">Postal / Zip Code</label></div>
+                                        </div>
+                                        <div class="country">
+                                            <select>
+                                                <option></option>
+                                                <option>United States</option>
+                                                <option>Canada</option>
+                                                <option>France</option>
+                                                <option>India</option>
+                                                <option>Brazil</option>
+                                            </select>
+                                            <div><label class="labelForText">Country</label></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="paymentPercentage">
+                                <div class="headerLabel"><label>Down Payment Percentage</label></div>
+                                <select>
+                                    <option></option>
+                                    <option>Not Applicable</option>
+                                    <option>0% - 5%</option>
+                                    <option>6% - 10</option>
+                                </select>
+                            </div>
+                            <div class="mortageCompany">
+                                <div class="headerLabel"><label>Current Mortage Company</label></div>
+                                <select>
+                                    <option></option>
+                                    <option>Company One</option>
+                                    <option>Company Two</option>
+                                </select>
+                            </div>
+                            <div class="referalEstateAgent">
+                                <div class="headerLabel"><label>Would you like a Referral to a Real Estate
+                                        Agent?</label></div>
+                                <div>
+                                    <select>
+                                        <option></option>
+                                        <option>Yes, I'm Buying a home</option>
+                                        <option>Yes, I'm selling and buying a home.</option>
+                                        <option>Yes, I'm selling.</option>
+                                        <option>No.</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="age">
+                                <div class="headerLabel"><label>Age</label></div>
+                                <input type="number">
+                            </div>
+                            <div class="occupation">
+                                <div class="headerLabel"><label>Occupation</label></div>
+                                <input type="text">
+                            </div>
+                            <div class="currentJob">
+                                <div class="headerLabel"><label>How long have you been at your current job?</label>
+                                </div>
+                                <select>
+                                    <option>First choice</option>
+                                    <option>Second choice</option>
+                                    <option>Third choice</option>
+                                </select>
+                            </div>
+                            <div class="houseHoldContainer">
+                                <div class="headerLabel"><label>Household Income</label></div>
+                                <div class="dollarToCents">
+                                    <div class="dollar">
+                                        <div class="dollarSymbol">
+                                            <label>$</label>
+                                        </div>
+                                        <div>
+                                            <input type="number" />
+                                            <div><label class="labelForText">Dollars</label></div>
+                                        </div>
+                                    </div>
+                                    <span>.</span>
+                                    <div class="cents">
+                                        <input type="number">
+                                        <div><label class="labelForText">Cents</label></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="creditRating">
+                                <div><label class="headerLabel">Please describe your credit rating</label></div>
+                                <select>
+                                    <option>First choice</option>
+                                    <option>Second choice</option>
+                                    <option>Third choice</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="formBreak"></div>
+
+                        <div class="contactInformation">
+                            <div class="contactInformationLabel"><label>Contact Information</label></div>
+                            <div class="name">
+                                <div class="headerLabel"><Label>Name</Label></div>
+                                <div class="nameDetails">
+                                    <div class="nameTitle">
+                                        <input type="text">
+                                        <div class="titleLabe"><label class="labelForText">Title</label></div>
+                                    </div>
+                                    <div class="nameFirst">
+                                        <input type="text">
+                                        <div><label class="labelForText">First</label></div>
+                                    </div>
+                                    <div class="nameLast">
+                                        <input type="text">
+                                        <div><label class="labelForText">Last</label></div>
+                                    </div>
+                                    <div class="nameSuffix">
+                                        <input type="text">
+                                        <div><label class="labelForText">Suffix</label></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contactInformationAddress">
+                                <div class="headerLabel"><label>Address</label></div>
+                                <div class="contactInformationStreetAddress">
+                                    <div class="streetAddress">
+                                        <div class="streetPart">
+                                            <input type="text">
+                                            <div class="street"><label class="labelForText">Street Address</label></div>
+                                        </div>
+                                        <div class="addressPart">
+                                            <input type="text">
+                                            <div class="address"><label class="labelForText">Address Line2</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="cityState">
+                                        <div class="city">
+                                            <input type="text">
+                                            <div><label class="labelForText">City</label></div>
+                                        </div>
+                                        <div class="state">
+                                            <input type="text">
+                                            <div><label class="labelForText">State / Province / Region</label></div>
+                                        </div>
+                                    </div>
+                                    <div class="postalCountry">
+                                        <div class="postal">
+                                            <input type="text">
+                                            <div><label class="labelForText">Postal / Zip Code</label></div>
+                                        </div>
+                                        <div class="country">
+                                            <select>
+                                                <option></option>
+                                                <option>United States</option>
+                                                <option>Canada</option>
+                                                <option>France</option>
+                                                <option>India</option>
+                                                <option>Brazil</option>
+                                            </select>
+                                            <div><label class="labelForText">Country</label></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="primaryPhone">
+                                <div class="headerLabel"><label>Primary Phone</label></div>
+                                <div class="primaryPhoneForFlex">
+                                    <div class="primaryPhoneCode">
+                                        <input type="number">
+                                        <div class="primaryPhoneNumberText"><label class="labelForText">###</label>
+                                        </div>
+                                    </div>
+                                    -
+                                    <div class="primaryPhoneFirstNumber">
+                                        <input type="number">
+                                        <div class="primaryPhoneNumberText"><label class="labelForText">###</label>
+                                        </div>
+                                    </div>
+                                    -
+                                    <div class="primaryPhoneLastNumber">
+                                        <input type="number">
+                                        <div class="primaryPhoneNumberText"><label class="labelForText">####</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="alternatePhone">
+                                <div class="headerLabel"><label>Alternate Phone</label></div>
+                                <div class="alternatePhoneForFlex">
+                                    <div class="primaryPhoneCode">
+                                        <input type="number">
+                                        <div class="primaryPhoneNumberText"><label class="labelForText">###</label>
+                                        </div>
+                                    </div>
+                                   -
+                                    <div class="primaryPhoneFirstNumber">
+                                        <input type="number">
+                                        <div class="alternateNumberText"><label class="labelForText">###</label></div>
+                                    </div>
+                                    -
+                                    <div class="primaryPhoneLastNumber">
+                                        <input type="number">
+                                        <div class="alternateNumberText"><label class="labelForText">####</label></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="email">
+                                <div class="headerLabel"><label>Email Address</label></div>
+                                <input type="email">
+                            </div>
+                        </div>
+                        <div class="submit">
+                            <button type="submit">Submit</button>
+                        </div>
+                        <div class="conditionOfService">
+                            <label class="labelForTerms">This site is protected by reCAPTCHA Enterprise and the Google
+                                <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a
+                                    href="https://policies.google.com/terms">Terms of Service</a> apply.</label>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="sponsorContainer">
+                <div class="">
+                    <div class="poweredBy">
+                        <a target="_blank" title="powered by Wufoo"
+                            href="https://www.wufoo.com/?utm_source=form-footer&utm_medium=logo">Powered By</a>
+                    </div>
+                    <div class="imageBottomLogo">
+                        <a target="_blank" href="https://www.wufoo.com/?utm_source=form-footer&utm_medium=logo"><img class="imgProperty" title="powered by Wufoo" src="./assets/images/wufoo-logo-500x210.png"></a>
+                    </div>
+                </div>
+                <div class="formCreateLink">
+                    <label>See how easy it is to <a target="_blank"
+                            href="https://www.wufoo.com/form-builder/?utm_source=form-footer&utm_medium=cta-link">
+                            create a form.</a>.</label>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
