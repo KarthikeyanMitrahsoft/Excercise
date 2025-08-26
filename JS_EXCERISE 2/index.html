@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vowels or Not</title>
+    <link rel="stylesheet" href="./assets/Css/bootstrap.min.css">
+</head>
+<body>
+    <section class="vh-100 gradient-custom">
+        <div class="container py-5 h-100">
+            <div class="row d-flex justify-content-center align-items-center h-100">
+                <div class="col-12 col-md-8 col-lg-6 col-xl-5">
+                    <div class="card bg-dark text-white" style="border-radius: 1rem;">
+                        <div class="card-body p-5 text-center">
+                            <div>
+                                <p>Vowels or Not</p>
+                            </div>
+                            <div class="mb-md-5 mt-md-4 pb-5">
+                                <div data-mdb-input-init class="form-outline form-white mb-4">
+                                    <input type="text" id="inputText" class="form-control form-control-lg" />
+                                </div>
+                                <div id="alertMsg"></div>
+                                <button data-mdb-button-init data-mdb-ripple-init class="btn btn-primary"
+                                    onclick="findFunction()">Find</button>
+                                <button data-mdb-button-init data-mdb-ripple-init class="btn btn-danger"
+                                    onclick="handleReset()">Reset</button>
+                                <div id="successMsg"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="./assets/Js/Script.js"></script>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Date and Time</title>
+    <link rel="stylesheet" href="./assets/Css/bootstrap.min.css">
+</head>
+
+<body class="bg-dark-subtle">
+    <div class="container bg-primary-subtle"
+        style="margin-top:10%; border:none solid black; align-items: center; padding: 2%;">
+        <section>
+            <div class="">
+                <table class="table">
+                    <div class="text-center">
+                        <h4>Current Date and Time</h4>
+                    </div>
+                    <tr>
+                        <td class=" text-center bg-primary-subtle text-dark ">
+                            <label>Year: </label><input readonly="true" type="text" id="year"
+                                style="width: 6%; border:0.5 solid gray; text-align: center;">
+                            <label>month: </label> <input readonly="true" type="text"
+                                style="width: 6%;border:0.5 solid gray; text-align: center" id="month">
+                            <label>Date: </label><input readonly="true" type="text"
+                                style="width: 6%; border:0.5 solid gray; text-align: center" id="date">
+                            <label>Hour: </label><input readonly="true" class="text-center" type="text"
+                                style="width: 6%; border:0.5 solid gray" style="width: 6%; border:0.5 solid gray; "
+                                id="hour">
+                            <label>Minutes: </label><input readonly="true"
+                                style="width: 6%; border:0.5 solid gray; text-align: center" type="text" id="min">
+                            <label>Seconds: </label> <input type="text"
+                                style="width: 6%;border:0.5 solid gray; text-align: center" id="sec">
+                            <label>Milisecond: </label><input readonly="true"
+                                style="width: 6%; border:0.5 solid gray; text-align: center" type="text" id="milisec">
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <h5 class="text-center">GMT + 0530 (Indian Standard Time) </h5>
+            <div class="border border-1 bg-light-subtle text-light"
+                style="width: 32%; padding: 18px; margin-left: 35%; height: 20%;">
+                <div class="text-dark p-3" style="width: 25rem; height: 9rem;">
+                    <div class="d-flex flex-row gap-2">
+                        <div class="mb-4">
+                            <label>Local Date & Time: </label>
+                        </div>
+                        <div>
+                            <p id="localDate"></p>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-row gap-2">
+                        <div class="mb-4">
+                            <label>UTC : </label>
+                        </div>
+                        <div>
+                            <p id="utc"> </p>
+                        </div>
+                    </div>
+                    <div class="d-flex flex-row gap-2">
+                        <div class="mb-4">
+                            <label>UTC Milliseconds:</label>
+                        </div>
+                        <div>
+                            <p id="utcMillisec"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gap-3 mt-4" style="padding-inline: 26%;"><button onclick="handleDate()"
+                        class="btn btn-primary text-center">Show</button>
+                    <button onclick="handleReset()" class="btn btn-danger text-center">Reset</button>
+                </div>
+            </div>
+    </div>
+    <script src="./assets/Js/Script.js"></script>
+</body>
+
+</html>
